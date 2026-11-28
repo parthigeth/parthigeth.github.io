@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varaivu — Tamil Office Documents for Gmail</title>
+  <style>
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1f2937; background: #f8fafc; margin: 0; line-height: 1.65; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 60px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 56px; height: 56px; border-radius: 12px; }
+  h1 { margin: 0; font-size: 1.75rem; color: #0f172a; }
+  .sub { color: #475569; margin: 4px 0 0; font-size: 0.98rem; }
+  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; }
+  h2 { margin-top: 0; font-size: 1.2rem; color: #1a73e8; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: #1a73e8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9rem; color: #64748b; display: flex; gap: 18px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="icon-128.png" alt="Varaivu logo">
+      <div>
+        <h1>Varaivu (வரைவு)</h1>
+        <p class="sub">Draft Tamil government-office letters, proceedings, notes, endorsements, and circulars from Gmail as DOCX.</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>What Varaivu Does</h2>
+      <p>Varaivu is a Google Workspace Gmail add-on designed for Tamil Nadu government offices. Open an email, pick the document format—Letter (கடிதம்), Proceedings (செயல்முறைகள்), Note Order (குறிப்பு ஆணை), Endorsement (மேலொப்பம்), or Circular (சுற்றறிக்கை)—and Varaivu reads the open message and supported attachments (PDF, Word, Excel, images) to generate a formatted Word (<code>.docx</code>) draft.</p>
+    </div>
+
+    <div class="card">
+      <h2>How It Works</h2>
+      <ol>
+        <li>Install Varaivu from the Google Workspace Marketplace and open any email in Gmail.</li>
+        <li>Open <strong>⚙ Settings</strong> in the Varaivu sidebar and enter your own Gemini API key and office profile (designation, office name, and place).</li>
+        <li>Select a document type, add an optional instruction, and click <strong>Generate</strong>.</li>
+        <li>Within 2–5 minutes, the finished <code>.docx</code> draft arrives in your Gmail inbox and is saved to your Google Drive folder <em>Varaivu Documents</em>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Privacy &amp; Data Handling</h2>
+      <ul>
+        <li><strong>No developer server:</strong> Your Gemini API key, office profile, and generated files stay in your own Google account.</li>
+        <li><strong>Explicit user action:</strong> Varaivu reads only the email you currently have open, and only when you click <strong>Generate</strong>.</li>
+        <li><strong>Minimal permissions:</strong> Uses narrow add-on scopes (<code>gmail.addons.current.message.action</code> and <code>drive.file</code>) and sends finished drafts only to your own email address.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <span>Published by Parthiban R</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="mailto:parthibanrathinam@gmail.com">Support</a>
+    </footer>
+  </div>
+</body>
+</html>

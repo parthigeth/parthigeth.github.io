@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Varaivu</title>
+  <style>
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1f2937; background: #f8fafc; margin: 0; line-height: 1.65; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 60px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 56px; height: 56px; border-radius: 12px; }
+  h1 { margin: 0; font-size: 1.75rem; color: #0f172a; }
+  .sub { color: #475569; margin: 4px 0 0; font-size: 0.98rem; }
+  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; }
+  h2 { margin-top: 0; font-size: 1.2rem; color: #1a73e8; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: #1a73e8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9rem; color: #64748b; display: flex; gap: 18px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="icon-128.png" alt="Varaivu logo">
+      <div>
+        <h1>Varaivu — Privacy Policy</h1>
+        <p class="sub">Last updated: November 28, 2026</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <p>Varaivu ("the add-on") is a Gmail add-on published by <strong>Parthiban R</strong> (Salem District, Tamil Nadu, India; contact: <a href="mailto:parthibanrathinam@gmail.com">parthibanrathinam@gmail.com</a>) that drafts Tamil government-office documents from an email chosen by the user.</p>
+
+      <h2>What the Add-on Accesses, and When</h2>
+      <ul>
+        <li><strong>The email you have open</strong> (subject, sender, date, body text, and supported attachments) — only when you tap <strong>Generate</strong>.</li>
+        <li><strong>Google Drive files created by the add-on</strong> (folders <em>Varaivu Documents</em> and <em>Varaivu Temp</em>). The add-on cannot access any other file in your Drive.</li>
+        <li><strong>Your email address</strong>, solely to email the finished DOCX draft to you.</li>
+        <li><strong>Your Settings</strong>: your Gemini API key and office profile details (office name, designation, place, superiors, and notes).</li>
+      </ul>
+
+      <h2>How Data Is Used</h2>
+      <ol>
+        <li>The open email is temporarily copied to <em>Varaivu Temp</em> in your Google Drive and deleted automatically once processing finishes (and within 1 day at most).</li>
+        <li>The email text, attachments, and office profile are sent to the <strong>Google Gemini API</strong> (<code>generativelanguage.googleapis.com</code>) using <strong>your own API key</strong>. Google processes that data under the terms of your Gemini API plan (free-tier keys may be used by Google to improve its products; paid-tier keys are not).</li>
+        <li>The generated DOCX file is saved to <em>Varaivu Documents</em> in your Drive (automatically removed after 30 days) and emailed only to you.</li>
+      </ol>
+
+      <h2>What We Do Not Do</h2>
+      <ul>
+        <li>We do not run a backend server and never receive, store, or view your emails, documents, API key, or settings.</li>
+        <li>We do not sell, share, or use your data for advertising or AI model training.</li>
+        <li>We do not read, modify, or delete any other emails in your mailbox, and we never send emails to anyone other than you.</li>
+      </ul>
+
+      <h2>Google API Limited Use Disclosure</h2>
+      <p>Varaivu's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Retention, Deletion &amp; Contact</h2>
+      <p>Temporary files are deleted within 1 day and generated documents in <em>Varaivu Documents</em> after 30 days. You can remove all stored settings at any time by clearing them in Settings or uninstalling the add-on, and revoke your API key in Google AI Studio. For questions or support, email <a href="mailto:parthibanrathinam@gmail.com">parthibanrathinam@gmail.com</a>.</p>
+    </div>
+
+    <footer>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="mailto:parthibanrathinam@gmail.com">parthibanrathinam@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
